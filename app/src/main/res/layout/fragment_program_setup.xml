@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Program tercihi": gün sayısı + antrenman biçimi, altında öneri ve uyarılar. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.program.ProgramSetupFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/space_large"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_max="@dimen/form_max_width">
+
+            <!-- Sadece kurulumda görünür; Program sekmesinden açılınca başlık üst çubukta -->
+            <TextView
+                android:id="@+id/textTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_medium"
+                android:text="@string/program_setup_title"
+                android:textAppearance="?attr/textAppearanceHeadlineMedium"
+                android:textColor="?attr/colorPrimary" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:layout_marginTop="0dp"
+                android:text="@string/label_weekly_days" />
+
+            <Spinner
+                android:id="@+id/spinnerDays"
+                style="@style/FormSpinner" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="@string/label_split" />
+
+            <Spinner
+                android:id="@+id/spinnerSplit"
+                style="@style/FormSpinner" />
+
+            <!-- Öneri: deneyime göre gün aralığı + seçilen güne önerilen biçim -->
+            <TextView
+                android:id="@+id/textRecommendation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:textAppearance="?attr/textAppearanceBodyMedium" />
+
+            <!-- Uyarılar: seçimi engellemez, sadece bilgi verir -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardWarnings"
+                style="@style/Widget.Material3.CardView.Filled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:visibility="gone"
+                app:cardBackgroundColor="?attr/colorErrorContainer">
+
+                <TextView
+                    android:id="@+id/textWarnings"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/space_medium"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="?attr/colorOnErrorContainer" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:text="@string/advice_free_choice"
+                android:textAppearance="?attr/textAppearanceBodySmall" />
+
+            <Button
+                android:id="@+id/buttonContinue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_large"
+                android:text="@string/button_continue" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gün düzenlemede hareket satırı: ad + ayar özeti (dokununca ayarlar), yukarı / aşağı / sil. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="0dp"
+    android:paddingEnd="@dimen/space_small">
+
+    <LinearLayout
+        android:id="@+id/areaExercise"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackground"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/space_medium"
+        android:paddingVertical="@dimen/space_small">
+
+        <TextView
+            android:id="@+id/textExerciseName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="?attr/textAppearanceBodyLarge" />
+
+        <TextView
+            android:id="@+id/textExerciseDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:alpha="0.7"
+            android:textAppearance="?attr/textAppearanceBodyMedium" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/buttonUp"
+        style="@style/Widget.Material3.Button.IconButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/cd_move_up"
+        app:icon="@drawable/ic_arrow_up" />
+
+    <Button
+        android:id="@+id/buttonDown"
+        style="@style/Widget.Material3.Button.IconButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/cd_move_down"
+        app:icon="@drawable/ic_arrow_down" />
+
+    <Button
+        android:id="@+id/buttonRemove"
+        style="@style/Widget.Material3.Button.IconButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/cd_remove_exercise"
+        app:icon="@drawable/ic_delete" />
+</LinearLayout>

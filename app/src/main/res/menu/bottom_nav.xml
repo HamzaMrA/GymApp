@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Alt menü sekmeleri. Öğe id'leri main_graph.xml'deki ekran id'leriyle aynı olmalıdır:
+    NavigationUI dokunulan öğeyi aynı id'li ekrana bağlar.
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_nav_home"
+        android:title="@string/tab_home" />
+    <item
+        android:id="@+id/programFragment"
+        android:icon="@drawable/ic_nav_program"
+        android:title="@string/tab_program" />
+    <item
+        android:id="@+id/exercisesFragment"
+        android:icon="@drawable/ic_nav_exercises"
+        android:title="@string/tab_exercises" />
+    <item
+        android:id="@+id/progressFragment"
+        android:icon="@drawable/ic_nav_progress"
+        android:title="@string/tab_progress" />
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_nav_profile"
+        android:title="@string/tab_profile" />
+</menu>

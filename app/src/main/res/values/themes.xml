@@ -1,0 +1,13 @@
+<resources>
+    <!-- Uygulama teması: Material 3, sistemin açık/koyu moduna uyar, üst çubuk (ActionBar) yok -->
+    <style name="Theme.GymApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Ana renk ailesi: butonlar, başlıklar, seçili alanlar -->
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/brand_on_primary</item>
+        <item name="colorPrimaryContainer">@color/brand_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/brand_on_primary_container</item>
+        <!-- İkincil kap rengi: alt menüde seçili sekmenin arka planı -->
+        <item name="colorSecondaryContainer">@color/brand_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/brand_on_primary_container</item>
+    </style>
+</resources>

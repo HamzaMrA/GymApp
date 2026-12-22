@@ -1,0 +1,122 @@
+<resources>
+    <!--
+        Açılır liste (Spinner) ve profil etiketleri. Sıra, ilgili enum'un sırasıyla aynı olmalıdır
+        (etiket = dizi[enum.ordinal()]).
+    -->
+
+    <!-- Sex: MALE, FEMALE -->
+    <!-- Hatırlatıcı günleri (Pazartesi'den Pazar'a; maskedeki bit sırası) -->
+    <string-array name="day_short_labels">
+        <item>Pzt</item>
+        <item>Sal</item>
+        <item>Çar</item>
+        <item>Per</item>
+        <item>Cum</item>
+        <item>Cmt</item>
+        <item>Paz</item>
+    </string-array>
+
+    <!-- "X gündür antrenman yok" seçenekleri; değerleri RemindersFragment.INACTIVITY_DAYS -->
+    <string-array name="inactivity_labels">
+        <item>Kapalı</item>
+        <item>2 gün</item>
+        <item>3 gün</item>
+        <item>4 gün</item>
+        <item>5 gün</item>
+        <item>7 gün</item>
+    </string-array>
+
+    <!-- Kas radarının eksenleri (MuscleGroup sırası) -->
+    <string-array name="muscle_groups">
+        <item>Göğüs</item>
+        <item>Sırt</item>
+        <item>Omuz</item>
+        <item>Biceps</item>
+        <item>Triceps</item>
+        <item>Ön bacak</item>
+        <item>Arka bacak</item>
+        <item>Kalça</item>
+        <item>Kalf</item>
+        <item>Karın</item>
+    </string-array>
+
+    <string-array name="sex_labels">
+        <item>Erkek</item>
+        <item>Kadın</item>
+    </string-array>
+
+    <!-- Experience: BEGINNER, INTERMEDIATE, ADVANCED -->
+    <string-array name="experience_labels">
+        <item>Yeni başlayan (0–6 ay)</item>
+        <item>Orta (6 ay – 2 yıl)</item>
+        <item>İleri (2 yıldan fazla)</item>
+    </string-array>
+
+    <!-- Haftalık gün: 1–7 (index + 1). Biçimden bağımsız seçilir. -->
+    <string-array name="weekly_days_labels">
+        <item>1 gün</item>
+        <item>2 gün</item>
+        <item>3 gün</item>
+        <item>4 gün</item>
+        <item>5 gün</item>
+        <item>6 gün</item>
+        <item>7 gün</item>
+    </string-array>
+
+    <!-- SplitType: FULL_BODY, UPPER_LOWER, UPPER_LOWER_PPL, PPL (adlar İngilizce) -->
+    <string-array name="split_labels">
+        <item>Full Body</item>
+        <item>Upper/Lower</item>
+        <item>Upper/Lower + PPL</item>
+        <item>Push/Pull/Legs</item>
+    </string-array>
+
+    <!-- wger kategorileri (İngilizce anahtar) ve Türkçe karşılıkları; sıra aynı olmalı -->
+    <string-array name="category_keys">
+        <item>Abs</item>
+        <item>Arms</item>
+        <item>Back</item>
+        <item>Calves</item>
+        <item>Cardio</item>
+        <item>Chest</item>
+        <item>Legs</item>
+        <item>Shoulders</item>
+    </string-array>
+    <string-array name="category_labels">
+        <item>Karın</item>
+        <item>Kol</item>
+        <item>Sırt</item>
+        <item>Kalf</item>
+        <item>Kardiyo</item>
+        <item>Göğüs</item>
+        <item>Bacak</item>
+        <item>Omuz</item>
+    </string-array>
+
+    <!-- TrainingStyle: VOLUME, HEAVY, STRENGTH -->
+    <!-- Dinlenme hedefi seçeneği: sıra ProgramEditor.RestMode ile aynı -->
+    <string-array name="rest_mode_labels">
+        <item>Stil varsayılanı</item>
+        <item>Özel süre</item>
+        <item>Hedef yok (sadece kronometre)</item>
+    </string-array>
+
+    <string-array name="style_labels">
+        <item>Hacim</item>
+        <item>Ağır set</item>
+        <item>Güç</item>
+    </string-array>
+
+    <!-- Goal: BULK, RECOMP, CUT -->
+    <string-array name="goal_labels">
+        <item>Kilo alarak kas kazanmak</item>
+        <item>Kilo almadan kas kazanmak</item>
+        <item>Yağ yakmak / zayıflamak</item>
+    </string-array>
+
+    <!-- Focus: HYPERTROPHY, STRENGTH -->
+    <string-array name="focus_labels">
+        <item>Kas gelişimi</item>
+        <item>Güç</item>
+    </string-array>
+</resources>

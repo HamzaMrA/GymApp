@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Profil sekmesi: ad/e-posta, profil bilgileri tablosu, düzenle ve çıkış butonları. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.profile.ProfileFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_medium">
+
+        <TextView
+            android:id="@+id/textName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="?attr/textAppearanceHeadlineSmall" />
+
+        <TextView
+            android:id="@+id/textEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="?attr/textAppearanceBodyMedium" />
+
+        <!-- Etiket | değer satırları; stretchColumns=1: değer sütunu kalan genişliği alır -->
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_large"
+            android:stretchColumns="1">
+
+            <TableRow android:paddingVertical="@dimen/space_small">
+                <TextView style="@style/ProfileLabel" android:text="@string/hint_age" />
+                <TextView android:id="@+id/valueAge" style="@style/ProfileValue" />
+            </TableRow>
+
+            <TableRow android:paddingVertical="@dimen/space_small">
+                <TextView style="@style/ProfileLabel" android:text="@string/label_sex" />
+                <TextView android:id="@+id/valueSex" style="@style/ProfileValue" />
+            </TableRow>
+
+            <TableRow android:paddingVertical="@dimen/space_small">
+                <TextView style="@style/ProfileLabel" android:text="@string/hint_height" />
+                <TextView android:id="@+id/valueHeight" style="@style/ProfileValue" />
+            </TableRow>
+
+            <TableRow android:paddingVertical="@dimen/space_small">
+                <TextView style="@style/ProfileLabel" android:text="@string/hint_weight" />
+                <TextView android:id="@+id/valueWeight" style="@style/ProfileValue" />
+            </TableRow>
+
+            <TableRow android:paddingVertical="@dimen/space_small">
+                <TextView style="@style/ProfileLabel" android:text="@string/label_experience" />
+                <TextView android:id="@+id/valueExperience" style="@style/ProfileValue" />
+            </TableRow>
+
+            <TableRow android:paddingVertical="@dimen/space_small">
+                <TextView style="@style/ProfileLabel" android:text="@string/label_days_short" />
+                <TextView android:id="@+id/valueDays" style="@style/ProfileValue" />
+            </TableRow>
+
+            <TableRow android:paddingVertical="@dimen/space_small">
+                <TextView style="@style/ProfileLabel" android:text="@string/label_goal" />
+                <TextView android:id="@+id/valueGoal" style="@style/ProfileValue" />
+            </TableRow>
+
+            <TableRow android:paddingVertical="@dimen/space_small">
+                <TextView style="@style/ProfileLabel" android:text="@string/label_focus" />
+                <TextView android:id="@+id/valueFocus" style="@style/ProfileValue" />
+            </TableRow>
+        </TableLayout>
+
+        <!-- Ayar: dinlenme hedefi dolunca bildirim (kapalıyken sayaç sadece ileri sayar) -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchRestWarnings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_large"
+            android:text="@string/label_rest_warnings"
+            android:textAppearance="?attr/textAppearanceBodyLarge" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:alpha="0.7"
+            android:text="@string/rest_warnings_info"
+            android:textAppearance="?attr/textAppearanceBodySmall" />
+
+        <Button
+            android:id="@+id/buttonNutrition"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_medium"
+            android:text="@string/profile_nutrition" />
+
+        <Button
+            android:id="@+id/buttonReminders"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_small"
+            android:text="@string/button_reminders" />
+
+        <Button
+            android:id="@+id/buttonEditProfile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_large"
+            android:text="@string/button_edit_profile" />
+
+        <Button
+            android:id="@+id/buttonLogout"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_small"
+            android:text="@string/button_logout" />
+    </LinearLayout>
+</ScrollView>

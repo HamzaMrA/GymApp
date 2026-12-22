@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ana ekranın gezinme grafiği: 5 sekme + sekmelerden açılan alt ekranlar. -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.hamza.gymapp.ui.home.HomeFragment"
+        android:label="@string/tab_home"
+        tools:layout="@layout/fragment_home">
+
+        <!-- Programı olmayan kullanıcı için -->
+        <action
+            android:id="@+id/action_home_to_programSetup"
+            app:destination="@id/programSetupFragment" />
+
+        <!-- Antrenman başlatma / devam etme -->
+        <action
+            android:id="@+id/action_home_to_workout"
+            app:destination="@id/workoutFragment" />
+
+        <!-- Beslenme kartı -->
+        <action
+            android:id="@+id/action_home_to_nutrition"
+            app:destination="@id/nutritionFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/programFragment"
+        android:name="com.hamza.gymapp.ui.program.ProgramFragment"
+        android:label="@string/tab_program"
+        tools:layout="@layout/fragment_program">
+
+        <action
+            android:id="@+id/action_program_to_programSetup"
+            app:destination="@id/programSetupFragment" />
+
+        <!-- Programdaki harekete dokununca detayı -->
+        <action
+            android:id="@+id/action_program_to_exerciseDetail"
+            app:destination="@id/exerciseDetailFragment" />
+
+        <!-- Gün başlığındaki "Düzenle" -->
+        <action
+            android:id="@+id/action_program_to_dayEdit"
+            app:destination="@id/dayEditFragment" />
+    </fragment>
+
+    <!-- Program günü düzenleme: hareket ekle / sil / sırala; satıra dokununca hareket ayarları -->
+    <fragment
+        android:id="@+id/dayEditFragment"
+        android:name="com.hamza.gymapp.ui.program.DayEditFragment"
+        android:label="@string/day_edit_title"
+        tools:layout="@layout/fragment_day_edit">
+        <argument
+            android:name="dayId"
+            app:argType="long" />
+        <argument
+            android:name="dayName"
+            app:argType="string" />
+
+        <action
+            android:id="@+id/action_dayEdit_to_exerciseSettings"
+            app:destination="@id/exerciseSettingsFragment" />
+
+        <action
+            android:id="@+id/action_dayEdit_to_picker"
+            app:destination="@id/programExercisePickerFragment" />
+    </fragment>
+
+    <!-- Program hareketinin ayarları: set, stil, alt sınır, artış; hareketi değiştirme -->
+    <fragment
+        android:id="@+id/exerciseSettingsFragment"
+        android:name="com.hamza.gymapp.ui.program.ExerciseSettingsFragment"
+        android:label="@string/exercise_settings_title"
+        tools:layout="@layout/fragment_exercise_settings">
+        <argument
+            android:name="programExerciseId"
+            app:argType="long" />
+
+        <action
+            android:id="@+id/action_exerciseSettings_to_picker"
+            app:destination="@id/programExercisePickerFragment" />
+    </fragment>
+
+    <!-- Program için hareket seçme: Hareketler ekranı, seçilen hareketi önceki ekrana döndürür -->
+    <fragment
+        android:id="@+id/programExercisePickerFragment"
+        android:name="com.hamza.gymapp.ui.exercises.ExercisesFragment"
+        android:label="@string/picker_choose_title"
+        tools:layout="@layout/fragment_exercises">
+        <argument
+            android:name="pickResult"
+            android:defaultValue="true"
+            app:argType="boolean" />
+        <argument
+            android:name="excludedIds"
+            android:defaultValue="@null"
+            app:argType="long[]"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/exercisesFragment"
+        android:name="com.hamza.gymapp.ui.exercises.ExercisesFragment"
+        android:label="@string/tab_exercises"
+        tools:layout="@layout/fragment_exercises">
+
+        <action
+            android:id="@+id/action_exercises_to_detail"
+            app:destination="@id/exerciseDetailFragment" />
+    </fragment>
+
+    <!-- Hareket detayı: üst çubukta hareketin adı yazar ({exerciseName} argümandan gelir) -->
+    <fragment
+        android:id="@+id/exerciseDetailFragment"
+        android:name="com.hamza.gymapp.ui.exercises.ExerciseDetailFragment"
+        android:label="{exerciseName}"
+        tools:layout="@layout/fragment_exercise_detail">
+        <argument
+            android:name="exerciseId"
+            app:argType="long" />
+        <argument
+            android:name="exerciseName"
+            app:argType="string" />
+    </fragment>
+
+    <!-- İlerleme sekmesi: geçmiş antrenmanlar -->
+    <fragment
+        android:id="@+id/progressFragment"
+        android:name="com.hamza.gymapp.ui.progress.ProgressFragment"
+        android:label="@string/tab_progress"
+        tools:layout="@layout/fragment_progress">
+
+        <!-- Geçmiş antrenmanı görüntüleme/düzenleme -->
+        <action
+            android:id="@+id/action_progress_to_workout"
+            app:destination="@id/workoutFragment" />
+
+        <action
+            android:id="@+id/action_progress_to_pastWorkout"
+            app:destination="@id/pastWorkoutFragment" />
+
+        <action
+            android:id="@+id/action_progress_to_weeklyReport"
+            app:destination="@id/weeklyReportFragment" />
+    </fragment>
+
+    <!-- Haftalık rapor: hafta seçici, sayılar, rekorlar, kas radarı. weekStart: açılacak haftanın
+         Pazartesi'si (gün numarası; -1 = bu hafta), Pazartesi bildiriminden gelir. -->
+    <fragment
+        android:id="@+id/weeklyReportFragment"
+        android:name="com.hamza.gymapp.ui.report.WeeklyReportFragment"
+        android:label="@string/report_title"
+        tools:layout="@layout/fragment_weekly_report">
+
+        <argument
+            android:name="weekStart"
+            android:defaultValue="-1L"
+            app:argType="long" />
+    </fragment>
+
+    <!-- Hatırlatıcılar (Profil'den) -->
+    <fragment
+        android:id="@+id/remindersFragment"
+        android:name="com.hamza.gymapp.ui.reminders.RemindersFragment"
+        android:label="@string/reminders_title"
+        tools:layout="@layout/fragment_reminders" />
+
+    <!-- Geçmiş antrenman ekleme: tarih + gün → antrenman ekranı (bu ekran yığından çıkarılır) -->
+    <fragment
+        android:id="@+id/pastWorkoutFragment"
+        android:name="com.hamza.gymapp.ui.progress.PastWorkoutFragment"
+        android:label="@string/past_title"
+        tools:layout="@layout/fragment_past_workout">
+
+        <action
+            android:id="@+id/action_pastWorkout_to_workout"
+            app:destination="@id/workoutFragment"
+            app:popUpTo="@id/pastWorkoutFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Antrenman: canlı kayıt, geriye dönük kayıt ve düzenleme -->
+    <fragment
+        android:id="@+id/workoutFragment"
+        android:name="com.hamza.gymapp.ui.workout.WorkoutFragment"
+        android:label="@string/workout_title"
+        tools:layout="@layout/fragment_workout">
+        <argument
+            android:name="workoutId"
+            app:argType="long" />
+
+        <!-- Bitince özet; antrenman ekranı yığından çıkarılır (geri tuşu özete değil başlangıç ekranına) -->
+        <action
+            android:id="@+id/action_workout_to_summary"
+            app:destination="@id/workoutSummaryFragment"
+            app:popUpTo="@id/workoutFragment"
+            app:popUpToInclusive="true" />
+
+        <action
+            android:id="@+id/action_workout_to_picker"
+            app:destination="@id/exercisePickerFragment" />
+
+        <action
+            android:id="@+id/action_workout_to_exerciseDetail"
+            app:destination="@id/exerciseDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/workoutSummaryFragment"
+        android:name="com.hamza.gymapp.ui.workout.WorkoutSummaryFragment"
+        android:label="@string/summary_title"
+        tools:layout="@layout/fragment_workout_summary">
+        <argument
+            android:name="workoutId"
+            app:argType="long" />
+    </fragment>
+
+    <!-- Antrenmana hareket ekleme: Hareketler ekranının seçim modu -->
+    <fragment
+        android:id="@+id/exercisePickerFragment"
+        android:name="com.hamza.gymapp.ui.exercises.ExercisesFragment"
+        android:label="@string/picker_title"
+        tools:layout="@layout/fragment_exercises">
+        <argument
+            android:name="pickForWorkout"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.hamza.gymapp.ui.profile.ProfileFragment"
+        android:label="@string/tab_profile"
+        tools:layout="@layout/fragment_profile">
+
+        <action
+            android:id="@+id/action_profile_to_profileForm"
+            app:destination="@id/profileFormFragment" />
+
+        <action
+            android:id="@+id/action_profile_to_reminders"
+            app:destination="@id/remindersFragment" />
+
+        <action
+            android:id="@+id/action_profile_to_nutrition"
+            app:destination="@id/nutritionFragment" />
+    </fragment>
+
+    <!-- Beslenme ve vücut: kalori/makro hedefi, kilo eğilimi, kilo/ölçü kayıtları -->
+    <fragment
+        android:id="@+id/nutritionFragment"
+        android:name="com.hamza.gymapp.ui.nutrition.NutritionFragment"
+        android:label="@string/nutrition_title"
+        tools:layout="@layout/fragment_nutrition">
+
+        <action
+            android:id="@+id/action_nutrition_to_bodyEntry"
+            app:destination="@id/bodyEntryFragment" />
+    </fragment>
+
+    <!-- Kilo/ölçü kaydı: entryId 0 = yeni kayıt; başlık açan ekrandan gelir -->
+    <fragment
+        android:id="@+id/bodyEntryFragment"
+        android:name="com.hamza.gymapp.ui.nutrition.BodyEntryFragment"
+        android:label="{title}"
+        tools:layout="@layout/fragment_body_entry">
+        <argument
+            android:name="entryId"
+            android:defaultValue="0L"
+            app:argType="long" />
+        <argument
+            android:name="title"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Profil düzenleme: kurulumla aynı form, isSetup = false -->
+    <fragment
+        android:id="@+id/profileFormFragment"
+        android:name="com.hamza.gymapp.ui.profile.ProfileFormFragment"
+        android:label="@string/profile_edit_title"
+        tools:layout="@layout/fragment_profile_form">
+        <argument
+            android:name="isSetup"
+            android:defaultValue="false"
+            app:argType="boolean" />
+
+        <!-- Deneyim/odak değişince yeni program; form yığından çıkarılır, sonunda Profil sekmesine dönülür -->
+        <action
+            android:id="@+id/action_profileForm_to_programSetup"
+            app:destination="@id/programSetupFragment"
+            app:popUpTo="@id/profileFormFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Yeni program: kurulumdaki ekranların aynısı, isSetup = false -->
+    <fragment
+        android:id="@+id/programSetupFragment"
+        android:name="com.hamza.gymapp.ui.program.ProgramSetupFragment"
+        android:label="@string/program_setup_title"
+        tools:layout="@layout/fragment_program_setup">
+        <argument
+            android:name="isSetup"
+            android:defaultValue="false"
+            app:argType="boolean" />
+
+        <action
+            android:id="@+id/action_programSetup_to_knownLifts"
+            app:destination="@id/knownLiftsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/knownLiftsFragment"
+        android:name="com.hamza.gymapp.ui.program.KnownLiftsFragment"
+        android:label="@string/known_lifts_title"
+        tools:layout="@layout/fragment_known_lifts">
+        <argument
+            android:name="weeklyDays"
+            app:argType="integer" />
+        <argument
+            android:name="split"
+            app:argType="integer" />
+        <argument
+            android:name="isSetup"
+            android:defaultValue="false"
+            app:argType="boolean" />
+    </fragment>
+
+</navigation>

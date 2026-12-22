@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Giriş akışının gezinme grafiği:
+    Giriş ⇄ Kayıt → Profil kurulumu → Program tercihi → Bilinen kaldırışlar → (Intent) Ana ekran
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/auth_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.hamza.gymapp.ui.auth.LoginFragment"
+        android:label="@string/login_title"
+        tools:layout="@layout/fragment_login">
+
+        <!-- Girişten kayda geçiş -->
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment" />
+
+        <!-- Profili olmayan kullanıcı girişte kuruluma gider; geri yığını temizlenir -->
+        <action
+            android:id="@+id/action_login_to_profileForm"
+            app:destination="@id/profileFormFragment"
+            app:popUpTo="@id/auth_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.hamza.gymapp.ui.auth.RegisterFragment"
+        android:label="@string/register_title"
+        tools:layout="@layout/fragment_register">
+
+        <!-- Kayıttan sonra profil kurulumu; geri tuşu kayıt formuna dönmez -->
+        <action
+            android:id="@+id/action_register_to_profileForm"
+            app:destination="@id/profileFormFragment"
+            app:popUpTo="@id/auth_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Profil kurulumu: düzenlemeyle aynı form, isSetup = true -->
+    <fragment
+        android:id="@+id/profileFormFragment"
+        android:name="com.hamza.gymapp.ui.profile.ProfileFormFragment"
+        android:label="@string/profile_setup_title"
+        tools:layout="@layout/fragment_profile_form">
+        <argument
+            android:name="isSetup"
+            android:defaultValue="true"
+            app:argType="boolean" />
+
+        <action
+            android:id="@+id/action_profileForm_to_programSetup"
+            app:destination="@id/programSetupFragment" />
+    </fragment>
+
+    <!-- Program tercihi: gün + biçim -->
+    <fragment
+        android:id="@+id/programSetupFragment"
+        android:name="com.hamza.gymapp.ui.program.ProgramSetupFragment"
+        android:label="@string/program_setup_title"
+        tools:layout="@layout/fragment_program_setup">
+        <argument
+            android:name="isSetup"
+            android:defaultValue="true"
+            app:argType="boolean" />
+
+        <action
+            android:id="@+id/action_programSetup_to_knownLifts"
+            app:destination="@id/knownLiftsFragment" />
+    </fragment>
+
+    <!-- Bilinen kaldırışlar (atlanabilir); argümanlar ProgramSetupFragment'tan gelir -->
+    <fragment
+        android:id="@+id/knownLiftsFragment"
+        android:name="com.hamza.gymapp.ui.program.KnownLiftsFragment"
+        android:label="@string/known_lifts_title"
+        tools:layout="@layout/fragment_known_lifts">
+        <argument
+            android:name="weeklyDays"
+            app:argType="integer" />
+        <argument
+            android:name="split"
+            app:argType="integer" />
+        <argument
+            android:name="isSetup"
+            android:defaultValue="true"
+            app:argType="boolean" />
+    </fragment>
+
+</navigation>

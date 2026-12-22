@@ -1,0 +1,28 @@
+{
+  "_aciklama": "Program şablonları. Her biçim (split) için günler sıra modeliyle döner. Hareketler öncelik sırasıyla: deneyime göre ilk 4 / 5 / 6 hareket alınır. Hareketler exercises.json'daki 'key' ile anılır. Kod değiştirmeden düzenlenebilir.",
+  "FULL_BODY": [
+    { "name": "Full Body A", "exercises": ["squat", "bench_press", "barbell_row", "romanian_deadlift", "lateral_raise", "biceps_curl"] },
+    { "name": "Full Body B", "exercises": ["deadlift", "overhead_press", "lat_pulldown", "leg_press", "incline_dumbbell_press", "triceps_pushdown"] }
+  ],
+  "UPPER_LOWER": [
+    { "name": "Upper A", "exercises": ["bench_press", "barbell_row", "overhead_press", "lat_pulldown", "biceps_curl", "triceps_pushdown"] },
+    { "name": "Lower A", "exercises": ["squat", "romanian_deadlift", "leg_press", "leg_curl", "calf_raise", "hanging_leg_raise"] },
+    { "name": "Upper B", "exercises": ["incline_dumbbell_press", "pull_up", "dumbbell_shoulder_press", "seated_cable_row", "lateral_raise", "hammer_curl"] },
+    { "name": "Lower B", "exercises": ["deadlift", "bulgarian_split_squat", "leg_extension", "leg_curl", "calf_raise", "hanging_leg_raise"] }
+  ],
+  "UPPER_LOWER_PPL": [
+    { "name": "Upper A", "exercises": ["bench_press", "barbell_row", "overhead_press", "lat_pulldown", "biceps_curl", "triceps_pushdown"] },
+    { "name": "Lower A", "exercises": ["squat", "romanian_deadlift", "leg_press", "leg_curl", "calf_raise", "hanging_leg_raise"] },
+    { "name": "Push B", "exercises": ["dumbbell_bench_press", "dumbbell_shoulder_press", "cable_fly", "lateral_raise", "overhead_triceps_extension", "dips"] },
+    { "name": "Pull B", "exercises": ["lat_pulldown", "seated_cable_row", "dumbbell_row", "face_pull", "biceps_curl", "hammer_curl"] },
+    { "name": "Legs B", "exercises": ["leg_press", "bulgarian_split_squat", "romanian_deadlift", "leg_extension", "leg_curl", "calf_raise"] }
+  ],
+  "PPL": [
+    { "name": "Push A", "exercises": ["bench_press", "overhead_press", "incline_dumbbell_press", "lateral_raise", "triceps_pushdown", "dips"] },
+    { "name": "Pull A", "exercises": ["deadlift", "pull_up", "barbell_row", "face_pull", "biceps_curl", "hammer_curl"] },
+    { "name": "Legs A", "exercises": ["squat", "romanian_deadlift", "leg_press", "leg_curl", "calf_raise", "hanging_leg_raise"] },
+    { "name": "Push B", "exercises": ["dumbbell_bench_press", "dumbbell_shoulder_press", "cable_fly", "lateral_raise", "overhead_triceps_extension", "dips"] },
+    { "name": "Pull B", "exercises": ["lat_pulldown", "seated_cable_row", "dumbbell_row", "face_pull", "biceps_curl", "hammer_curl"] },
+    { "name": "Legs B", "exercises": ["leg_press", "bulgarian_split_squat", "romanian_deadlift", "leg_extension", "leg_curl", "calf_raise"] }
+  ]
+}

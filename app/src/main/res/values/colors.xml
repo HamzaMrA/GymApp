@@ -1,0 +1,16 @@
+<resources>
+    <!-- Uygulama simgesinin arka plan rengi -->
+    <color name="ic_launcher_background">#FF6D00</color>
+
+    <!--
+        Ana renk (açık tema). Simgedeki turuncunun koyusu: beyaz yazıyla okunur kontrast (~5:1).
+        Koyu tema karşılıkları values-night/colors.xml içinde.
+    -->
+    <color name="brand_primary">#C43E00</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#FFDBCC</color>
+    <color name="brand_on_primary_container">#3A0B00</color>
+
+    <!-- Grafik çizgisi: zemine karşı en az 3:1 kontrastlı ton -->
+    <color name="chart_line">#C43E00</color>
+</resources>

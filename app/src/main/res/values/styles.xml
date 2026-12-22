@@ -1,0 +1,75 @@
+<resources>
+    <!-- Tekrar eden görünüm ayarları tek yerde: formlarda ve profil tablosunda kullanılır. -->
+
+    <!-- Form bölüm başlığı ("Kişisel bilgiler", "Antrenman") -->
+    <style name="FormSection">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">@dimen/space_small</item>
+        <item name="android:textAppearance">?attr/textAppearanceTitleMedium</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+    </style>
+
+    <!-- Spinner / RadioGroup üstündeki küçük etiket -->
+    <style name="FormLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/space_medium</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelLarge</item>
+    </style>
+
+    <!-- Açılır liste: tam genişlik, dokunması kolay yükseklik -->
+    <style name="FormSpinner">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <!-- Bilinen kaldırışlar: yan yana iki alan (ağırlık | tekrar) -->
+    <style name="KnownLiftRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <style name="KnownLiftField" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+    </style>
+
+    <!-- Ağırlık: virgül de kabul edilir (bkz. profil formundaki kilo alanı) -->
+    <style name="KnownLiftKgInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:inputType">numberDecimal</item>
+        <item name="android:digits">0123456789.,</item>
+        <item name="android:maxLength">6</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:imeOptions">actionNext|flagNoExtractUi</item>
+    </style>
+
+    <style name="KnownLiftRepsInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:inputType">number</item>
+        <item name="android:maxLength">2</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:imeOptions">actionNext|flagNoExtractUi</item>
+    </style>
+
+    <!-- Profil tablosu: sol sütun etiket, sağ sütun değer -->
+    <style name="ProfileLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingEnd">@dimen/space_medium</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyLarge</item>
+        <item name="android:alpha">0.7</item>
+    </style>
+
+    <style name="ProfileValue">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyLarge</item>
+    </style>
+</resources>

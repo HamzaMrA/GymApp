@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Antrenman listesinde hareket başlığı: ad (dokununca detay), hedef, geçen seans, açıklama. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/space_medium"
+    android:paddingTop="@dimen/space_medium">
+
+    <TextView
+        android:id="@+id/textName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:textAppearance="?attr/textAppearanceTitleMedium"
+        android:textColor="?attr/colorPrimary" />
+
+    <!-- "Hedef: 3 set × 6–12 tekrar · 62,5 kg" -->
+    <TextView
+        android:id="@+id/textTarget"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceBodyMedium" />
+
+    <!-- "Geçen (28 Kas): 60×12, 60×10" -->
+    <TextView
+        android:id="@+id/textPrevious"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:alpha="0.7"
+        android:textAppearance="?attr/textAppearanceBodySmall"
+        android:visibility="gone" />
+
+    <!-- Ağırlığın neden değiştiği / kalibrasyon / ek ağırlık bilgisi -->
+    <TextView
+        android:id="@+id/textNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textAppearance="?attr/textAppearanceBodySmall"
+        android:textColor="?attr/colorSecondary"
+        android:visibility="gone" />
+</LinearLayout>

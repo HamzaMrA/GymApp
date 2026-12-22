@@ -1,0 +1,9 @@
+# gradlew Linux/Mac betiği: satır sonu her zaman LF
+gradlew text eol=lf
+# Windows betikleri: satır sonu CRLF
+*.bat text eol=crlf
+# İkili dosyalar: git dokunmaz
+*.jar binary
+*.png binary
+*.webp binary
+*.mp4 binary

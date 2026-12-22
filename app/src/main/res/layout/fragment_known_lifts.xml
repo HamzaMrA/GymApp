@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Bilinen kaldırışlar (isteğe bağlı): her hareket için ağırlık × tekrar. Her alanın id'si ayrıdır;
+    aynı id tekrar kullanılırsa döndürmede kaydedilen değerler karışır.
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.program.KnownLiftsFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/space_large"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_max="@dimen/form_max_width">
+
+            <!-- Sadece kurulumda görünür; ana ekrandan açılınca başlık üst çubukta -->
+            <TextView
+                android:id="@+id/textTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/known_lifts_title"
+                android:textAppearance="?attr/textAppearanceHeadlineSmall"
+                android:textColor="?attr/colorPrimary" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:text="@string/known_lifts_explanation"
+                android:textAppearance="?attr/textAppearanceBodyMedium" />
+
+            <!-- Squat -->
+            <TextView style="@style/FormLabel" android:text="@string/lift_squat" />
+            <LinearLayout style="@style/KnownLiftRow">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/layoutSquatKg"
+                    style="@style/KnownLiftField"
+                    android:hint="@string/hint_weight_kg">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editSquatKg"
+                        style="@style/KnownLiftKgInput" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/layoutSquatReps"
+                    style="@style/KnownLiftField"
+                    android:layout_marginStart="@dimen/space_small"
+                    android:hint="@string/hint_reps">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editSquatReps"
+                        style="@style/KnownLiftRepsInput" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <!-- Bench Press -->
+            <TextView style="@style/FormLabel" android:text="@string/lift_bench" />
+            <LinearLayout style="@style/KnownLiftRow">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/layoutBenchKg"
+                    style="@style/KnownLiftField"
+                    android:hint="@string/hint_weight_kg">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editBenchKg"
+                        style="@style/KnownLiftKgInput" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/layoutBenchReps"
+                    style="@style/KnownLiftField"
+                    android:layout_marginStart="@dimen/space_small"
+                    android:hint="@string/hint_reps">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editBenchReps"
+                        style="@style/KnownLiftRepsInput" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <!-- Deadlift -->
+            <TextView style="@style/FormLabel" android:text="@string/lift_deadlift" />
+            <LinearLayout style="@style/KnownLiftRow">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/layoutDeadliftKg"
+                    style="@style/KnownLiftField"
+                    android:hint="@string/hint_weight_kg">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editDeadliftKg"
+                        style="@style/KnownLiftKgInput" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/layoutDeadliftReps"
+                    style="@style/KnownLiftField"
+                    android:layout_marginStart="@dimen/space_small"
+                    android:hint="@string/hint_reps">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editDeadliftReps"
+                        style="@style/KnownLiftRepsInput" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <!-- Overhead Press -->
+            <TextView style="@style/FormLabel" android:text="@string/lift_ohp" />
+            <LinearLayout style="@style/KnownLiftRow">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/layoutOhpKg"
+                    style="@style/KnownLiftField"
+                    android:hint="@string/hint_weight_kg">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editOhpKg"
+                        style="@style/KnownLiftKgInput" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/layoutOhpReps"
+                    style="@style/KnownLiftField"
+                    android:layout_marginStart="@dimen/space_small"
+                    android:hint="@string/hint_reps">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editOhpReps"
+                        style="@style/KnownLiftRepsInput" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <!-- Barbell Row -->
+            <TextView style="@style/FormLabel" android:text="@string/lift_row" />
+            <LinearLayout style="@style/KnownLiftRow">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/layoutRowKg"
+                    style="@style/KnownLiftField"
+                    android:hint="@string/hint_weight_kg">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editRowKg"
+                        style="@style/KnownLiftKgInput" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/layoutRowReps"
+                    style="@style/KnownLiftField"
+                    android:layout_marginStart="@dimen/space_small"
+                    android:hint="@string/hint_reps">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editRowReps"
+                        style="@style/KnownLiftRepsInput" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/buttonCreate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_large"
+                android:text="@string/button_create_program" />
+
+            <Button
+                android:id="@+id/buttonSkip"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/button_skip_known_lifts" />
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/progressCreate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/space_small"
+                android:indeterminate="true"
+                android:visibility="gone" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

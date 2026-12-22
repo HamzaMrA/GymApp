@@ -1,0 +1,15 @@
+<resources>
+    <!-- Boşluklar: tüm ekranlarda aynı ölçüler kullanılır -->
+    <dimen name="space_small">8dp</dimen>
+    <dimen name="space_medium">16dp</dimen>
+    <dimen name="space_large">24dp</dimen>
+
+    <!-- Formların en fazla genişliği: tablet/yatay ekranda alanlar aşırı uzamasın -->
+    <dimen name="form_max_width">480dp</dimen>
+    <!-- Liste/kart içeren ekranların en fazla genişliği (tablet ve yatay ekran) -->
+    <dimen name="content_max_width">640dp</dimen>
+    <!-- Tablet ve büyük ekranda (layout-sw600dp) tüm ekranların içeriğinin en fazla genişliği -->
+    <dimen name="tablet_content_width">720dp</dimen>
+    <!-- Haftalık rapordaki kas tablosunun sayı sütunları -->
+    <dimen name="report_column_width">80dp</dimen>
+</resources>

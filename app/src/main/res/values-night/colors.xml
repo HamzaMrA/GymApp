@@ -1,0 +1,10 @@
+<resources>
+    <!-- Koyu tema: koyu zeminde okunsun diye açık turuncu, üstündeki yazı koyu -->
+    <color name="brand_primary">#FFB596</color>
+    <color name="brand_on_primary">#5A1B00</color>
+    <color name="brand_primary_container">#7F2B00</color>
+    <color name="brand_on_primary_container">#FFDBCC</color>
+
+    <!-- Grafik çizgisi: koyu zeminde ana renk (#FFB596) fazla soluk kalır, daha doygun turuncu -->
+    <color name="chart_line">#E8682E</color>
+</resources>

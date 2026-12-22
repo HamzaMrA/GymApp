@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Uygulamanın ekranları, izinleri ve alıcıları -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- wger API'den hareket kütüphanesini ve görselleri indirmek için (kurulumda otomatik verilir) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Dinlenme sayacı bildirimleri; Android 13+ kullanıcıdan çalışma anında istenir -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!--
+        Dinlenme hedefi dolunca uyarının ekran kapalıyken de zamanında gelmesi için tam zamanlı
+        alarm. Android 13+: USE_EXACT_ALARM (kurulumda verilir; Google Play bu izni saat ve
+        zamanlayıcı işlevli uygulamalara sınırlar). Android 12: SCHEDULE_EXACT_ALARM.
+    -->
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission
+        android:name="android.permission.SCHEDULE_EXACT_ALARM"
+        android:maxSdkVersion="32" />
+
+    <!-- Adım sayar: Android 10+ "Fiziksel aktivite" izni çalışma anında istenir -->
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+    <!-- Adım sensörü olmayan cihazlarda da kurulabilir; adım kartı sensör yoksa bunu söyler -->
+    <uses-feature
+        android:name="android.hardware.sensor.stepcounter"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GymApp">
+
+        <!--
+            Başlangıç ekranı: giriş/kayıt. adjustResize: klavye açılınca pencere küçülür, form
+            kaydırılabilir kalır.
+        -->
+        <activity
+            android:name=".ui.auth.AuthActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Ana ekran: sadece uygulamanın içinden (açık Intent ile) açılır -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- Dinlenme hedefi alarmı ve bildirimdeki "Durdur"; sadece uygulamanın kendi Intent'leri -->
+        <receiver
+            android:name=".rest.RestAlarmReceiver"
+            android:exported="false" />
+    </application>
+
+</manifest>

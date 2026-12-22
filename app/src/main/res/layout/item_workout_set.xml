@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Set satırı: sıra no + ağırlık + tekrar + onay (✓). Onaylanan set vurgulanır ve alanları kilitlenir;
+    ✓'e tekrar basınca onay kalkar. Kayıt modunda ✓ gizlidir (Kaydet hepsini yazar).
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rowSet"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/space_medium"
+    android:paddingVertical="2dp">
+
+    <TextView
+        android:id="@+id/textNumber"
+        android:layout_width="32dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceTitleSmall" />
+
+    <!-- digits: Türkçe klavyede ondalık virgül de girilebilsin -->
+    <EditText
+        android:id="@+id/editWeight"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_weight="1"
+        android:digits="0123456789.,"
+        android:gravity="center"
+        android:hint="@string/hint_set_kg"
+        android:importantForAutofill="no"
+        android:imeOptions="actionNext|flagNoExtractUi"
+        android:inputType="numberDecimal"
+        android:maxLength="6"
+        android:selectAllOnFocus="true" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/space_small"
+        android:importantForAccessibility="no"
+        android:text="@string/set_times"
+        android:textAppearance="?attr/textAppearanceBodyLarge" />
+
+    <EditText
+        android:id="@+id/editReps"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:hint="@string/hint_set_reps"
+        android:importantForAutofill="no"
+        android:imeOptions="actionDone|flagNoExtractUi"
+        android:inputType="number"
+        android:maxLength="3"
+        android:selectAllOnFocus="true" />
+
+    <!-- MaterialButton: işaretli/işaretsiz (checkable) durumu için -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonDone"
+        style="@style/Widget.Material3.Button.IconButton.Outlined"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_small"
+        android:checkable="true"
+        android:contentDescription="@string/cd_set_done"
+        app:icon="@drawable/ic_check" />
+</LinearLayout>

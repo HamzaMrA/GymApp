@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Program listesinde hareket satırı: ad + "3 × 6–12 · Hacim · 65 kg". -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/space_medium"
+    android:paddingVertical="@dimen/space_small">
+
+    <TextView
+        android:id="@+id/textExerciseName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceBodyLarge" />
+
+    <TextView
+        android:id="@+id/textExerciseDetail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:alpha="0.7"
+        android:textAppearance="?attr/textAppearanceBodyMedium" />
+</LinearLayout>

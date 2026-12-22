@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Program listesinde gün başlığı satırı ("Upper A"  [Sıradaki]  Düzenle). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/space_medium"
+    android:paddingTop="@dimen/space_medium"
+    android:paddingEnd="@dimen/space_small">
+
+    <TextView
+        android:id="@+id/textDayName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textAppearance="?attr/textAppearanceTitleLarge"
+        android:textColor="?attr/colorPrimary" />
+
+    <!-- Sıra modelinde sıradaki gün -->
+    <TextView
+        android:id="@+id/textNextBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_badge"
+        android:paddingHorizontal="@dimen/space_small"
+        android:paddingVertical="2dp"
+        android:text="@string/badge_next"
+        android:textAppearance="?attr/textAppearanceLabelMedium"
+        android:textColor="?attr/colorOnPrimaryContainer"
+        android:visibility="gone" />
+
+    <!-- Günün hareketlerini düzenleme ekranını açar -->
+    <Button
+        android:id="@+id/buttonEditDay"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_small"
+        android:text="@string/button_edit" />
+</LinearLayout>

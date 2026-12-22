@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hareket detayı: görsel, ad, kategori, kaslar, açıklama, atıf. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.exercises.ExerciseDetailFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/space_medium"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_max="@dimen/form_max_width">
+
+            <ImageView
+                android:id="@+id/imageExercise"
+                android:layout_width="match_parent"
+                android:layout_height="240dp"
+                android:background="@drawable/bg_image"
+                android:contentDescription="@string/detail_image_description"
+                android:padding="@dimen/space_small"
+                android:scaleType="fitCenter" />
+
+            <TextView
+                android:id="@+id/textNoImage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:alpha="0.7"
+                android:gravity="center"
+                android:text="@string/detail_no_image"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/textName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:textAppearance="?attr/textAppearanceHeadlineSmall" />
+
+            <TextView
+                android:id="@+id/textCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:alpha="0.7"
+                android:textAppearance="?attr/textAppearanceBodyMedium" />
+
+            <!-- Kaslar -->
+            <TextView
+                style="@style/FormLabel"
+                android:text="@string/detail_primary_muscles" />
+
+            <TextView
+                android:id="@+id/textPrimaryMuscles"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBodyLarge" />
+
+            <TextView
+                style="@style/FormLabel"
+                android:text="@string/detail_secondary_muscles" />
+
+            <TextView
+                android:id="@+id/textSecondaryMuscles"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBodyLarge" />
+
+            <!-- Kullanıcının bu hareketteki rekorları -->
+            <TextView
+                style="@style/FormLabel"
+                android:text="@string/detail_records" />
+
+            <TextView
+                android:id="@+id/textRecords"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="2dp"
+                android:textAppearance="?attr/textAppearanceBodyLarge" />
+
+            <!-- Gelişim: haftalık en iyi değerin çizgi grafiği; altındaki özet metni grafiğin yazılı karşılığı -->
+            <TextView
+                style="@style/FormLabel"
+                android:text="@string/detail_progress" />
+
+            <TextView
+                android:id="@+id/textProgressInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+
+            <com.hamza.gymapp.ui.chart.LineChartView
+                android:id="@+id/chartProgress"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="8dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/textProgressSummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textAppearance="?attr/textAppearanceBodyMedium" />
+
+            <!-- Açıklama (Türkçe veya wger'in İngilizcesi) -->
+            <TextView
+                android:id="@+id/textDescriptionLabel"
+                style="@style/FormLabel"
+                android:text="@string/detail_description" />
+
+            <TextView
+                android:id="@+id/textDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:textAppearance="?attr/textAppearanceBodyMedium" />
+
+            <!-- Atıf: CC lisansı gereği -->
+            <TextView
+                android:id="@+id/textAttribution"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_large"
+                android:alpha="0.6"
+                android:textAppearance="?attr/textAppearanceBodySmall" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

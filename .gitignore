@@ -1,0 +1,31 @@
+# Derleme çıktıları ve Gradle önbelleği (her derlemede yeniden üretilir)
+.gradle/
+.kotlin/
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Bilgisayara özel ayarlar (SDK yolu, Android Studio pencere düzeni vb.)
+/local.properties
+/.idea/
+*.iml
+.DS_Store
+
+# İmza anahtarları, gizli bilgiler ve kişisel veriler (depoya eklenmez)
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+.env
+.env.*
+google-services.json
+*.db
+*.db-wal
+*.db-shm
+
+# Paketler, günlükler ve bellek dökümleri
+*.apk
+*.aab
+*.log
+*.hprof

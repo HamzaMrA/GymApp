@@ -1,0 +1,463 @@
+<resources>
+    <string name="app_name">GymApp</string>
+
+    <!-- Giriş -->
+    <string name="login_title">Giriş yap</string>
+    <string name="login_subtitle">Antrenmanına kaldığın yerden devam et</string>
+    <string name="button_login">Giriş yap</string>
+    <string name="button_go_register">Hesabın yok mu? Kayıt ol</string>
+
+    <!-- Kayıt -->
+    <string name="register_title">Hesap oluştur</string>
+    <string name="register_subtitle">Bilgilerin sadece bu telefonda saklanır</string>
+    <string name="button_register">Kayıt ol</string>
+    <string name="button_go_login">Zaten hesabın var mı? Giriş yap</string>
+
+    <!-- Form alanları -->
+    <string name="hint_name">Ad</string>
+    <string name="hint_email">E-posta</string>
+    <string name="hint_password">Şifre</string>
+    <string name="hint_password_confirm">Şifre (tekrar)</string>
+    <string name="helper_password">En az %1$d karakter; harf ve rakam içermeli</string>
+
+    <!-- Doğrulama ve hata mesajları -->
+    <string name="error_required">Bu alan boş bırakılamaz</string>
+    <string name="error_invalid_email">Geçerli bir e-posta adresi girin</string>
+    <string name="error_password_too_short">Şifre en az %1$d karakter olmalı</string>
+    <string name="error_password_letter_digit">Şifre en az bir harf ve bir rakam içermeli</string>
+    <string name="error_password_mismatch">Şifreler eşleşmiyor</string>
+    <string name="error_name_length">Ad %1$d–%2$d karakter olmalı</string>
+    <string name="error_email_taken">Bu e-posta ile kayıtlı bir hesap var</string>
+    <string name="error_invalid_credentials">E-posta veya şifre hatalı</string>
+    <string name="error_generic">Bir hata oluştu, tekrar deneyin</string>
+    <string name="error_not_a_number">Geçerli bir sayı girin</string>
+    <string name="error_out_of_range">%1$s ile %2$s arasında olmalı</string>
+    <string name="error_out_of_range_generic">Değer izin verilen aralığın dışında</string>
+    <string name="error_sex_required">Cinsiyet seçin</string>
+    <string name="error_future_date">Gelecek bir tarih seçilemez</string>
+
+    <!-- Alt menü sekmeleri -->
+    <string name="tab_home">Ana sayfa</string>
+    <string name="tab_program">Program</string>
+    <string name="tab_exercises">Hareketler</string>
+    <string name="tab_progress">İlerleme</string>
+    <string name="tab_profile">Profil</string>
+
+    <!-- Ana sayfa -->
+    <string name="welcome_user">Hoş geldin, %1$s</string>
+    <string name="home_next_workout_title">Sıradaki antrenman</string>
+
+    <!-- Profil formu -->
+    <string name="profile_setup_title">Profilini oluştur</string>
+    <string name="profile_setup_subtitle">Programın ve önerilerin bu bilgilere göre hazırlanır.</string>
+    <string name="profile_edit_title">Profili düzenle</string>
+    <string name="section_personal">Kişisel bilgiler</string>
+    <string name="section_training">Antrenman</string>
+    <string name="hint_age">Yaş</string>
+    <string name="hint_height">Boy</string>
+    <string name="hint_weight">Kilo</string>
+    <string name="suffix_cm">cm</string>
+    <string name="suffix_kg">kg</string>
+    <string name="label_sex">Cinsiyet</string>
+    <string name="sex_male">Erkek</string>
+    <string name="sex_female">Kadın</string>
+    <string name="label_experience">Deneyim</string>
+    <string name="label_weekly_days">Haftada kaç gün antrenman yapacaksın?</string>
+    <string name="label_days_short">Haftalık gün</string>
+    <string name="label_goal">Hedef</string>
+    <string name="label_focus">Odak</string>
+    <string name="warning_under_18">18 yaş altı: öneriler yetişkinlere göre hesaplanır, dikkatli kullan.</string>
+    <string name="button_continue">Devam</string>
+    <string name="button_save">Kaydet</string>
+    <string name="profile_saved">Profil kaydedildi</string>
+    <string name="dialog_new_program_title">Programını güncelleyelim mi?</string>
+    <string name="dialog_new_program_message">Deneyimin veya odağın değişti; mevcut programın eski bilgilere göre hazırlanmıştı. Yeni bilgilere göre yeni program oluşturmak ister misin? Eski program silinmez, arşivlenir; programda yaptığın düzenlemeler yeni programa taşınmaz.</string>
+    <string name="dialog_new_program_yes">Yeni program oluştur</string>
+    <string name="dialog_new_program_no">Şimdilik hayır</string>
+
+    <!-- Profil sekmesi -->
+    <string name="value_age">%1$d</string>
+    <string name="value_height">%1$d cm</string>
+    <string name="button_edit_profile">Profili düzenle</string>
+    <string name="button_logout">Çıkış yap</string>
+
+    <!-- Ana sayfa: sıradaki antrenman -->
+    <string name="home_no_program">Henüz programın yok.</string>
+    <string name="home_button_start">Başla</string>
+    <string name="home_button_other_day">Başka gün</string>
+    <string name="home_in_progress_title">Devam eden antrenman</string>
+    <string name="home_unsaved_past_title">Kaydedilmemiş geçmiş antrenman</string>
+    <string name="button_demo">Demo hesabıyla dene</string>
+    <string name="demo_info">8 haftalık örnek antrenmanla hazır hesap; her girişte bugüne göre yeniden oluşturulur.</string>
+    <string name="home_button_resume">Devam et</string>
+    <string name="started_at">başlangıç %1$s</string>
+    <string name="dialog_choose_day_title">Hangi günü yapacaksın?</string>
+
+    <!-- Program tercihi -->
+    <string name="program_setup_title">Program tercihi</string>
+    <string name="label_split">Antrenman biçimi</string>
+    <string name="advice_recommendation">%1$s için önerilen: haftada %2$d–%3$d gün.\n%4$d gün için önerilen biçim: %5$s.</string>
+    <string name="advice_free_choice">Bunlar sadece öneri; seçim senin.</string>
+    <string name="warning_days_above">Bu gün sayısı deneyimine göre fazla; kasların toparlanmaya vakti kalmayabilir.</string>
+    <string name="warning_days_below">Bu gün sayısı deneyimine göre az; ilerleme yavaşlayabilir.</string>
+    <string name="warning_no_rest_day">Haftada 7 gün: dinlenme günün yok. Kaslar dinlenirken gelişir.</string>
+    <string name="warning_too_few_days">Haftada 1 gün ilerleme için az; her kas haftada en fazla bir kez çalışır.</string>
+    <string name="warning_low_frequency">Bu biçimle her kas haftada yaklaşık %1$s kez çalışır; en az 2 kez önerilir.</string>
+    <string name="warning_full_body_too_often">Full Body\'yi haftada 5 gün veya daha fazla yaparsan aynı kaslar art arda günlerde çalışır; toparlanma zorlaşır.</string>
+
+    <!-- Bilinen kaldırışlar -->
+    <string name="known_lifts_title">Bilinen kaldırışlar</string>
+    <string name="known_lifts_explanation">Biliyorsan bu hareketlerde yakın zamanda yaptığın bir seti gir (ağırlık × tekrar). Başlangıç ağırlıkların buna göre hesaplanır. Bilmediğin hareketlerin ağırlığını ilk antrenmanda girersin.</string>
+    <string name="lift_squat">Squat</string>
+    <string name="lift_bench">Bench Press</string>
+    <string name="lift_deadlift">Deadlift</string>
+    <string name="lift_ohp">Overhead Press</string>
+    <string name="lift_row">Barbell Row</string>
+    <string name="hint_weight_kg">Ağırlık (kg)</string>
+    <string name="hint_reps">Tekrar</string>
+    <string name="button_create_program">Program oluştur</string>
+    <string name="button_skip_known_lifts">Bu adımı atla</string>
+    <string name="program_created">Yeni program oluşturuldu</string>
+
+    <!-- Program sekmesi -->
+    <string name="program_days_per_week">Haftada %1$d gün hedefi</string>
+    <string name="button_new_program">Yeni program</string>
+    <string name="badge_next">Sıradaki</string>
+    <string name="program_exercise_detail">%1$d × %2$d–%3$d · %4$s</string>
+    <string name="program_exercise_with_load">%1$s · %2$s</string>
+    <string name="load_calibration">ağırlık ilk antrenmanda</string>
+    <string name="load_bodyweight">vücut ağırlığı</string>
+    <string name="dialog_replace_program_title">Yeni program oluşturulsun mu?</string>
+    <string name="dialog_replace_program_message">Mevcut program arşivlenir; yaptığın düzenlemeler yeni programa taşınmaz.</string>
+
+    <!-- Program günü düzenleme -->
+    <string name="button_edit">Düzenle</string>
+    <string name="day_edit_title">{dayName} · Düzenle</string>
+    <string name="day_edit_info">Değişiklikler sonraki antrenmanlardan itibaren geçerli olur; geçmiş kayıtlar değişmez. Ayarlar için harekete dokun.</string>
+    <string name="day_edit_add">Hareket ekle</string>
+    <string name="cd_move_up">Yukarı taşı</string>
+    <string name="cd_move_down">Aşağı taşı</string>
+    <string name="cd_remove_exercise">Hareketi sil</string>
+    <string name="dialog_day_remove_title">Hareket silinsin mi?</string>
+    <string name="dialog_day_remove_message">%1$s bu günden çıkarılır. Geçmiş antrenman kayıtları silinmez.</string>
+    <string name="error_last_exercise">Günde en az bir hareket olmalı</string>
+    <string name="error_duplicate_exercise">Bu hareket bu günde zaten var</string>
+    <string name="picker_choose_title">Hareket seç</string>
+    <string name="error_add_exercise">Hareket eklenemedi, tekrar deneyin</string>
+    <string name="dialog_unsaved_title">Kaydedilmemiş değişiklikler</string>
+    <string name="dialog_unsaved_message">Kaydetmeden çıkarsan girdiğin değerler kaybolur ve eklediğin setler silinir.</string>
+    <string name="dialog_unsaved_message_past">Kaydetmeden çıkarsan girdiğin değerler kaybolur. Kayıt Ana sayfada kaydedilmemiş geçmiş antrenman olarak kalır.</string>
+    <string name="button_discard">Kaydetmeden çık</string>
+
+    <!-- Hareket ayarları -->
+    <string name="exercise_settings_title">Hareket ayarları</string>
+    <string name="button_change_exercise">Değiştir</string>
+    <string name="settings_exercise_changed">Kaydedince hareket değişir. Hedef ağırlık bu hareketin geçmiş kayıtlarından hesaplanır; kayıt yoksa ilk antrenmanda girilir.</string>
+    <string name="label_set_count">Set sayısı</string>
+    <string name="label_style">İdman stili</string>
+    <string name="style_option">%1$s (%2$d–%3$d tekrar)</string>
+    <string name="hint_lower_bound">Alt sınır (tekrar, isteğe bağlı)</string>
+    <string name="helper_lower_bound">Boş bırakılırsa %1$d. İlk set bunun altında kalırsa ağırlık düşürülür.</string>
+    <string name="hint_increment">Artış adımı (kg)</string>
+    <string name="helper_increment">Tüm setler %1$d tekrara ulaşınca ağırlık bu kadar artar.</string>
+    <string name="helper_increment_bodyweight">Vücut ağırlığı hareketinde ağırlık otomatik artmaz.</string>
+    <string name="label_rest">Dinlenme hedefi</string>
+    <string name="hint_rest_seconds">Dinlenme hedefi (saniye)</string>
+    <string name="helper_rest_seconds">%1$d–%2$d sn (ör. 150 = 2:30)</string>
+    <string name="rest_info_default">%1$s için %2$s. Hedef dolunca bildirim gelir; sayaç saymaya devam eder.</string>
+    <string name="rest_info_custom">Hedef dolunca bildirim gelir; sayaç saymaya devam eder.</string>
+    <string name="rest_info_none">Sayaç sadece geçen süreyi gösterir, uyarı vermez.</string>
+    <string name="rest_info_warnings_off">Hedef uyarıları Profil\'de kapalı: sayaç sadece geçen süreyi gösterir.</string>
+
+    <!-- Dinlenme sayacı -->
+    <string name="rest_idle">Dinlenme sayacı: set ✓ olunca başlar</string>
+    <string name="rest_running">Dinlenme %1$s</string>
+    <string name="rest_running_target">Dinlenme %1$s / %2$s</string>
+    <string name="rest_running_over">Dinlenme %1$s · hedef %2$s doldu</string>
+    <string name="rest_stopped">Son dinlenme: %1$s</string>
+    <string name="rest_start">Başlat</string>
+    <string name="rest_stop">Durdur</string>
+    <string name="rest_set_label">%1$s, %2$d. set</string>
+    <string name="rest_next_set">Sıradaki: %1$s</string>
+    <string name="rest_notification_title">Dinlenme · %1$s</string>
+    <string name="rest_notification_target">Hedef %1$s</string>
+    <string name="rest_notification_no_target">Hedef yok</string>
+    <string name="rest_notification_finished">Dinlenme bitti (%1$s)</string>
+    <string name="rest_notification_ready">Sıradaki set için hazırsın</string>
+    <string name="channel_rest_running">Dinlenme sayacı</string>
+    <string name="channel_rest_finished">Dinlenme bitti</string>
+    <string name="rest_permission_title">Bildirim izni</string>
+    <string name="rest_permission_message">Dinlenme hedefin dolunca, telefon cebindeyken veya ekran kapalıyken de haber verebilmemiz için bildirim izni gerekiyor. İzin vermezsen sayaç sadece antrenman ekranında çalışır.</string>
+    <string name="rest_permission_allow">İzin ver</string>
+    <string name="rest_permission_later">Şimdi değil</string>
+    <string name="rest_permission_denied">Bildirim izni verilmedi: dinlenme sayacı sadece ekranda çalışır. İstersen telefon ayarlarından açabilirsin.</string>
+    <string name="label_rest_warnings">Dinlenme hedefi uyarıları</string>
+    <string name="rest_warnings_info">Açıkken dinlenme hedefi dolunca bildirim gelir. Kapalıyken sayaç sadece geçen süreyi gösterir.</string>
+
+    <!-- Hareketler sekmesi -->
+    <string name="hint_search_exercise">Hareket ara (İngilizce ad)</string>
+    <string name="category_all">Tüm kategoriler</string>
+    <string name="button_sync">Güncelle</string>
+    <string name="library_count">%1$d hareket · kaynak: wger.de</string>
+    <string name="library_syncing">Kütüphane indiriliyor…</string>
+    <string name="library_syncing_progress">Kütüphane indiriliyor: %1$d / %2$d</string>
+    <string name="library_sync_error">İnternete bağlanılamadı. Şimdilik %1$d hareket var; bağlanınca Güncelle\'ye bas.</string>
+    <string name="library_empty">Aramaya uyan hareket yok.</string>
+    <string name="library_empty_none">Kütüphanede henüz hareket yok. İnternete bağlanınca Güncelle\'ye bas.</string>
+
+    <!-- Hareket detayı -->
+    <string name="detail_image_description">Hareketin görseli</string>
+    <string name="detail_no_image">Bu hareketin görseli yok.</string>
+    <string name="detail_primary_muscles">Ana kaslar</string>
+    <string name="detail_secondary_muscles">Yardımcı kaslar</string>
+    <string name="detail_description">Nasıl yapılır</string>
+    <string name="detail_description_english">Nasıl yapılır (İngilizce, wger.de)</string>
+    <string name="detail_no_description">Bu hareket için açıklama yok.</string>
+    <string name="attribution_image">Görsel: %1$s · %2$s · wger.de</string>
+    <string name="attribution_unknown_author">wger.de katkıcıları</string>
+    <string name="attribution_unknown_license">CC BY-SA</string>
+    <string name="attribution_data">Hareket verisi: wger.de (CC BY-SA)</string>
+
+    <!-- Ortak -->
+    <string name="button_delete">Sil</string>
+    <string name="button_cancel">Vazgeç</string>
+    <string name="button_done">Tamam</string>
+    <string name="workout_free">Serbest antrenman</string>
+    <string name="dialog_delete_workout_title">Antrenman silinsin mi?</string>
+    <string name="dialog_delete_workout_message">Bu antrenmanın tüm hareketleri ve setleri silinir. Bu işlem geri alınamaz.</string>
+    <string name="workout_deleted">Antrenman silindi</string>
+
+    <!-- Antrenman ekranı -->
+    <string name="workout_title">Antrenman</string>
+    <string name="workout_hint_live">Her seti yapınca ✓ ile onayla; onaylanan set hemen kaydedilir.</string>
+    <string name="workout_hint_record">Geçmiş kayıt: değerleri girip Kaydet\'e bas.</string>
+    <string name="workout_hint_edit">Düzenleme: değerleri değiştirip Kaydet\'e bas.</string>
+    <string name="workout_target">Hedef: %1$d set × %2$d–%3$d tekrar · %4$s</string>
+    <string name="workout_target_free">Plan dışı · %1$d–%2$d tekrar · %3$s</string>
+    <string name="load_enter_weight">ağırlığı sen gir</string>
+    <string name="workout_previous">Geçen (%1$s): %2$s</string>
+    <string name="workout_note_increase">Geçen sefer tüm setlerde %1$d tekrara ulaştın: +%2$s</string>
+    <string name="workout_note_decrease">İlk set alt sınırın (%1$d tekrar) altında kaldı: ağırlık %%10 azaltıldı.</string>
+    <string name="workout_note_calibration">İlk kayıt: düzgün formda yapabildiğin bir ağırlık gir.</string>
+    <string name="workout_note_add_weight">Tüm setlerde %1$d tekrara ulaştın. İstersen kemer + zincir veya ağırlık yeleğiyle ek ağırlık takabilirsin (kg alanına ek ağırlığı yaz).</string>
+    <string name="hint_set_kg">kg</string>
+    <string name="hint_set_extra_kg">+kg</string>
+    <string name="hint_set_reps">tekrar</string>
+    <string name="set_times">×</string>
+    <string name="cd_set_done">Seti onayla</string>
+    <string name="cd_delete_workout">Antrenmanı sil</string>
+    <string name="button_add_set">+ Set</string>
+    <string name="button_remove_set">− Set</string>
+    <string name="button_add_exercise">Hareket ekle</string>
+    <string name="button_finish">Bitir</string>
+    <string name="workout_no_exercises">Henüz hareket yok. \"Hareket ekle\" ile başla.</string>
+    <string name="dialog_finish_title">Antrenman bitirilsin mi?</string>
+    <string name="dialog_finish_message">Onaylanan setler kaydedilir.</string>
+    <string name="dialog_finish_unconfirmed">%1$d set onaylanmadı; bunlar kaydedilmez.</string>
+    <string name="dialog_remove_exercise_title">Hareket çıkarılsın mı?</string>
+    <string name="dialog_remove_exercise_message">Bu hareketin son seti; silinince hareket antrenmandan çıkarılır.</string>
+    <string name="workout_empty_deleted">Hiç set onaylanmadı; antrenman kaydedilmedi.</string>
+    <string name="workout_saved">Antrenman kaydedildi</string>
+    <string name="workout_invalid_set">%1$s, %2$d. set: %3$s</string>
+    <string name="picker_title">Hareket ekle</string>
+
+    <!-- Antrenman özeti -->
+    <string name="summary_title">Antrenman özeti</string>
+    <string name="score_title">Seans puanı</string>
+    <string name="summary_records_title">Yeni rekorlar</string>
+    <string name="record_new_one_rep_max">%1$s: tahmini 1RM %2$s (önceki %3$s)</string>
+    <string name="record_new_weight">%1$s: en ağır set %2$s (önceki %3$s)</string>
+    <string name="record_new_reps">%1$s: %2$d tekrar (önceki %3$d)</string>
+    <string name="detail_records">Rekorların</string>
+    <string name="record_best_one_rep_max">Tahmini 1RM: %1$s (%2$s, %3$s)</string>
+    <string name="record_best_weight">En ağır set: %1$s (%2$s)</string>
+    <string name="record_best_reps">En çok tekrar: %1$d (%2$s)</string>
+    <string name="record_none">Henüz kayıt yok.</string>
+    <string name="detail_progress">Gelişim</string>
+    <string name="report_title">Haftalık rapor</string>
+    <string name="report_this_week_title">Bu hafta</string>
+    <string name="report_this_week_line_target">%1$d/%2$d gün · %3$d set · %4$s</string>
+    <string name="report_this_week_line">%1$d gün · %2$d set · %3$s</string>
+    <string name="report_streak">Seri: %1$d hafta · hedef haftada %2$d gün</string>
+    <string name="report_streak_none">Seri henüz yok · hedef haftada %1$d gün</string>
+    <string name="report_target_met">Haftalık hedef (%1$d gün) tutuldu.</string>
+    <string name="report_target_missed">Haftalık hedef (%1$d gün) tutulmadı.</string>
+    <string name="report_week_current">Bu hafta (sürüyor)</string>
+    <string name="report_prev_week">Önceki hafta</string>
+    <string name="report_next_week">Sonraki hafta</string>
+    <string name="report_stat_days">Antrenman günü</string>
+    <string name="report_stat_sets">Set</string>
+    <string name="report_stat_volume">Hacim</string>
+    <string name="report_stat_records">Rekor</string>
+    <string name="report_value_of_target">%1$d / %2$d</string>
+    <string name="report_compare">Geçen hafta: %1$s\n%2$d hf ort.: %3$s</string>
+    <string name="report_compare_none">Kıyas için önceki hafta yok</string>
+    <string name="report_records_title">Haftanın rekorları</string>
+    <string name="report_records_none">Bu hafta rekor yok.</string>
+    <string name="report_muscles_title">Kas grupları (haftalık set)</string>
+    <string name="report_muscles_info">Ana kas 1, yardımcı kas 0,5 set sayılır; bir set bir grubu en fazla 1 sayar. Gri halka önerilen %1$d–%2$d set.</string>
+    <string name="report_legend_current">Bu hafta</string>
+    <string name="report_legend_average">Son %1$d hf ort.</string>
+    <string name="report_legend_band">Önerilen %1$d–%2$d</string>
+    <string name="report_column_week">Bu hafta</string>
+    <string name="report_column_average">Ort.</string>
+    <string name="report_column_average_weeks">%1$d hf ort.</string>
+    <string name="report_muscle_hint">Radarda veya tabloda bir kas grubuna dokun: o gruba set veren hareketler tabloda açılır.</string>
+    <string name="report_muscle_detail_line">%1$s: %2$d set</string>
+    <string name="report_muscle_detail_secondary">%1$s: %2$d set × 0,5 (yardımcı kas)</string>
+    <string name="report_muscle_detail_empty">Bu hafta bu gruba set yok.</string>
+    <string name="report_unmapped">%1$d set kas bilgisi olmayan hareketlerden; kas tablosuna girmedi.</string>
+    <string name="report_no_value">—</string>
+    <string name="reminders_title">Hatırlatıcılar</string>
+    <string name="button_reminders">Hatırlatıcılar</string>
+    <string name="reminders_training_title">Antrenman hatırlatıcısı</string>
+    <string name="reminders_training_info">Seçtiğin günlerde, seçtiğin saatte hatırlatılır; o gün antrenman başlattıysan hatırlatılmaz.</string>
+    <string name="reminders_days_label">Günler</string>
+    <string name="reminders_time_label">Saat</string>
+    <string name="reminders_inactivity_label">Gün seçmezsen: antrenmansız gün uyarısı</string>
+    <string name="reminders_inactivity_disabled">Gün seçtiğin için bu uyarı kullanılmıyor.</string>
+    <string name="reminders_weekly_title">Haftalık rapor</string>
+    <string name="reminders_weekly_switch">Pazartesi 09:00\'da geçen haftanın raporu</string>
+    <string name="reminders_timing_note">Hatırlatıcılar yaklaşık o saatte gelir; telefon pil tasarrufundaysa birkaç dakika gecikebilir.</string>
+    <string name="reminders_permission_off">Bildirim izni kapalı: hatırlatıcılar gösterilemez.</string>
+    <string name="reminders_permission_button">Bildirimlere izin ver</string>
+    <string name="reminders_time_picker_title">Hatırlatma saati</string>
+    <string name="channel_reminders">Hatırlatıcılar</string>
+    <string name="reminder_training_day_title">Bugün antrenman günü</string>
+    <string name="reminder_inactivity_title">%1$d gündür antrenman yok</string>
+    <string name="reminder_next_text">Sıradaki: %1$s</string>
+    <string name="reminder_text_no_program">Hazır olduğunda antrenmanını başlat.</string>
+    <string name="weekly_notice_title">Geçen haftanın raporu hazır</string>
+    <string name="weekly_notice_text">%1$s gün · %2$d set · %3$s · %4$d rekor</string>
+    <string name="share_button">Paylaş</string>
+    <string name="share_report_button">Raporu paylaş</string>
+    <string name="share_chooser_title">Paylaş</string>
+    <string name="share_no_app">Paylaşacak uygulama bulunamadı.</string>
+    <string name="share_footer">%1$s ile kaydedildi</string>
+    <string name="share_summary_score">Seans puanı: %1$d (%2$s)</string>
+    <string name="share_exercise_line">• %1$s: %2$s</string>
+    <string name="share_report_title">Haftalık rapor · %1$s</string>
+    <string name="share_report_stats">Antrenman günü: %1$s · Set: %2$d · Hacim: %3$s · Rekor: %4$d</string>
+    <string name="share_report_muscles">Kas grupları (haftalık set): %1$s</string>
+    <string name="progress_info_weighted">Haftalık en iyi tahmini 1RM (kg), son %1$d hafta</string>
+    <string name="progress_info_bodyweight">Haftalık en çok tekrar, son %1$d hafta</string>
+    <string name="progress_not_enough">Grafik için en az 2 farklı haftada kayıt gerekli.</string>
+    <string name="progress_summary">%1$s: %2$s → %3$s: %4$s (%5$s) · %6$d/%7$d hafta kayıtlı</string>
+    <string name="progress_week_label">%1$s haftası</string>
+    <string name="progress_reps">%1$s tekrar</string>
+    <string name="score_breakdown">Tamamlama %1$s · Hedef %2$s · İlerleme %3$s</string>
+    <string name="score_missing">—</string>
+    <string name="score_with_subtitle">%1$s · Seans puanı %2$d</string>
+    <string name="score_info_title">Seans puanı nasıl hesaplanır?</string>
+    <string name="score_info_message">Puan 0–100 arasıdır ve üç bölümden oluşur:\n\n• Tamamlama (%40): planlanan setlerin kaçı yapıldı.\n• Hedef (%40): setlerde alt sınır tekrara ve hedef ağırlığa ulaşıldı mı.\n• İlerleme (%20): her set geçen seansın aynı sıradaki setiyle kıyaslanır; daha ağır veya daha çok tekrar 100, aynı 70, daha az 40.\n\nHesaplanamayan bölüm (ör. bir hareketin ilk kaydında İlerleme, serbest antrenmanda Tamamlama ve Hedef) dışarıda kalır; kalan bölümler aynı oranla sayılır.</string>
+    <string name="summary_stats">%1$d hareket · %2$d set · toplam %3$s</string>
+    <string name="summary_duration">Süre: %1$d dk</string>
+    <string name="summary_exercise">%1$d set · en iyi: %2$s</string>
+    <string name="summary_next_increase">Sonraki seans: %1$s (+%2$s)</string>
+    <string name="summary_next_keep">Sonraki seans: %1$s</string>
+    <string name="summary_next_decrease">Sonraki seans: %1$s (%%10 düşüş)</string>
+    <string name="summary_next_add_weight">Sonraki seans: istersen ek ağırlık takabilirsin</string>
+
+    <!-- İlerleme sekmesi -->
+    <string name="progress_add_past">Geçmiş antrenman ekle</string>
+    <string name="progress_empty">Henüz kayıtlı antrenman yok. Ana sayfadan antrenmana başla veya yaptığın bir antrenmanı sonradan ekle.</string>
+    <string name="progress_item_stats">%1$d hareket · %2$d set · %3$s</string>
+
+    <!-- Geçmiş antrenman ekleme -->
+    <string name="past_title">Geçmiş antrenman</string>
+    <string name="past_explanation">Yaptığın ama o gün kaydetmediğin bir antrenmanı ekle. Saatler tutulmaz.</string>
+    <string name="hint_date">Tarih</string>
+    <string name="label_day">Gün</string>
+    <string name="past_in_progress">Devam eden bir antrenmanın var. Önce onu bitir veya sil.</string>
+
+    <!-- Beslenme ve vücut -->
+    <string name="nutrition_title">Beslenme ve vücut</string>
+    <string name="nutrition_daily_title">Günlük hedef</string>
+    <string name="nutrition_kcal">%1$s kcal</string>
+    <string name="nutrition_grams">%1$d g</string>
+    <string name="macro_protein">Protein</string>
+    <string name="macro_carb">Karbonhidrat</string>
+    <string name="macro_fat">Yağ</string>
+    <string name="nutrition_goal_bulk">Hedef: kilo alarak kas · bakım kalorisi +%%%1$d</string>
+    <string name="nutrition_goal_recomp">Hedef: kilo almadan kas · bakım kalorisi</string>
+    <string name="nutrition_goal_cut">Hedef: zayıflama · bakım kalorisi −%%%1$d</string>
+    <string name="nutrition_meals">Proteini günde %1$d öğüne böl: öğün başına yaklaşık %2$d g. Tek öğünde çok yüksek protein, gün içine yayılmış protein kadar etkili kullanılmaz.</string>
+    <string name="notice_under_adult">• 18 yaşından küçüksün: bu formüller yetişkinler için. Beslenme planını bir uzmanla konuş.</string>
+    <string name="notice_underweight_cut">• Vücut kitle indeksin %1$s (18,5 altı). Bu kiloda zayıflama hedefi önerilmez; hedefini profilden değiştirebilirsin.</string>
+    <string name="notice_floor">• Kalori önerisi %1$s kcal\'nin altına indirilmedi (bazal metabolizma ve güvenli alt sınır).</string>
+    <string name="notice_protein_reference">• Vücut kitle indeksin 30\'un üstünde olduğu için protein %1$s kiloya göre hesaplandı (yağ dokusu protein ihtiyacını artırmaz).</string>
+    <string name="nutrition_how_title">Nasıl hesaplandı?</string>
+    <string name="nutrition_how_bmr">1. Bazal metabolizma: %1$s kcal (Mifflin-St Jeor; %2$d yaş, %3$d cm, %4$s)</string>
+    <string name="nutrition_how_weight_average">%1$s, son 7 günün tartı ortalaması</string>
+    <string name="nutrition_how_weight_profile">%1$s, profildeki kilo</string>
+    <string name="nutrition_how_activity">2. Aktivite: %1$s (×%2$s). %3$s%4$s</string>
+    <string name="nutrition_how_days_measured">Son 4 haftanın kayıtlarına göre haftada %1$s antrenman günü.</string>
+    <string name="nutrition_how_days_estimate">Profildeki tahmine göre haftada %1$d antrenman günü (kayıt geçmişin 2 haftayı geçince kayıtlardan ölçülür).</string>
+    <string name="nutrition_how_steps">" Son 7 günde ortalama %1$s adım."</string>
+    <string name="nutrition_how_steps_shift_up">" Ortalama 10.000 adımın üstünde olduğu için düzey bir kademe artırıldı."</string>
+    <string name="nutrition_how_steps_shift_down">" Ortalama 5.000 adımın altında olduğu için düzey bir kademe azaltıldı."</string>
+    <string name="nutrition_how_maintenance">3. Bakım kalorisi: %1$s kcal</string>
+    <string name="nutrition_how_goal">4. Hedef: %1$s → %2$s kcal</string>
+    <string name="nutrition_how_goal_bulk">bakım +%%%1$d</string>
+    <string name="nutrition_how_goal_recomp">bakım kalorisi</string>
+    <string name="nutrition_how_goal_cut">bakım −%%%1$d</string>
+    <string name="nutrition_how_adjust">, kilo eğilimine göre %1$s kcal</string>
+    <string name="nutrition_how_macros">5. Protein %1$s g/kg · yağ kalorinin %%25\'i (en az 0,6 g/kg) · karbonhidrat kalan kalori</string>
+    <string-array name="activity_labels">
+        <item>hareketsiz</item>
+        <item>az aktif</item>
+        <item>orta aktif</item>
+        <item>çok aktif</item>
+    </string-array>
+    <string name="nutrition_weight_title">Kilo takibi</string>
+    <string name="nutrition_weight_none">Henüz tartı yok. Kilonu girdikçe hesap güncel kilonla yapılır ve haftalık eğilim gösterilir.</string>
+    <string name="nutrition_weight_average">7 günlük ortalama: %1$s (%2$d tartı)</string>
+    <string name="nutrition_weight_no_recent">Son 7 günde tartı yok; hesapta profildeki kilo (%1$s) kullanılıyor.</string>
+    <string name="nutrition_trend_change">Önceki haftaya göre %1$s (haftada %%%2$s). Hedefin için önerilen aralık: haftada %%%3$s ile %%%4$s.</string>
+    <string name="nutrition_trend_not_enough">Haftalık eğilim için son 7 günde ve ondan önceki 7 günde en az %1$d tartı gerekli. Günlük kilo su ve yemekle 1–2 kg oynar, bu yüzden tek tartıya bakılmaz.</string>
+    <string name="nutrition_trend_on_track">Değişim hedefinle uyumlu, kaloriyi değiştirmene gerek yok.</string>
+    <string name="nutrition_trend_increase">Değişim hedefin için düşük kalıyor: günlük kaloriyi %1$d kcal artırmanı öneririm.</string>
+    <string name="nutrition_trend_decrease">Değişim hedefin için yüksek kalıyor: günlük kaloriyi %1$d kcal azaltmanı öneririm.</string>
+    <string name="nutrition_trend_wait">Son kalori değişikliği %1$s tarihinde yapıldı; etkisini görmek için bir hafta tartı gerekli.</string>
+    <string name="nutrition_trend_limit">Kalori değişikliği zaten sınırda (%1$s kcal).</string>
+    <string name="nutrition_adjust_apply">Uygula (%1$s kcal)</string>
+    <string name="nutrition_adjust_reset">Değişikliği sıfırla</string>
+    <string name="nutrition_adjust_current">Uygulanan değişiklik: %1$s kcal.</string>
+    <string name="nutrition_chart_info">Haftalık ortalama kilo (kg), son %1$d hafta</string>
+    <string name="nutrition_chart_not_enough">Grafik için en az 2 farklı haftada tartı gerekli.</string>
+    <string name="nutrition_entries_title">Kayıtlar</string>
+    <string name="nutrition_add_entry">Ekle</string>
+    <string name="nutrition_entries_empty">Henüz kayıt yok. Kilonu ve istersen bel, göğüs, kol ölçünü ekle.</string>
+    <string name="nutrition_measure_waist">Bel %1$s</string>
+    <string name="nutrition_measure_chest">Göğüs %1$s</string>
+    <string name="nutrition_measure_arm">Kol %1$s</string>
+    <string name="nutrition_no_weight">Kilo girilmedi</string>
+    <string name="body_entry_title_new">Kilo / ölçü ekle</string>
+    <string name="body_entry_title_edit">Kaydı düzenle</string>
+    <string name="body_entry_explanation">Her alan isteğe bağlı; en az birini doldur. Kiloyu her gün aynı koşulda (ör. sabah, kahvaltıdan önce) tartılarak gir. Ölçüler, kilo değişmeden kas kazanırken ilerlemeyi gösterir.</string>
+    <string name="body_entry_measures">Vücut ölçüleri (çevre)</string>
+    <string name="hint_body_weight">Kilo</string>
+    <string name="hint_waist">Bel</string>
+    <string name="hint_chest">Göğüs</string>
+    <string name="hint_arm">Kol</string>
+    <string name="body_entry_empty_error">En az bir değer gir.</string>
+    <string name="body_entry_duplicate_error">Bu tarihte zaten bir kayıt var; listeden o kaydı düzenle.</string>
+    <string name="body_entry_saved">Kaydedildi</string>
+    <string name="body_entry_deleted">Kayıt silindi</string>
+    <string name="dialog_delete_entry_title">Kayıt silinsin mi?</string>
+    <string name="dialog_delete_entry_message">Bu günün kilo ve ölçü kaydı silinecek.</string>
+
+    <!-- Ana sayfa: beslenme ve adım kartları -->
+    <string name="home_nutrition_title">Bugünkü beslenme hedefi</string>
+    <string name="home_nutrition_detail">Ayrıntı ve kilo takibi</string>
+    <string name="home_steps_title">Adımlar</string>
+    <string name="home_steps_today">%1$s / %2$s adım</string>
+    <string name="home_steps_average">Son 7 gün ortalaması: %1$s adım</string>
+    <string name="home_steps_enable_info">Adım sayarı açarsan günlük adımın burada görünür ve kalori hesabındaki aktivite düzeyine katılır.</string>
+    <string name="home_steps_enable">Adım sayarı aç</string>
+    <string name="home_steps_denied">Adım izni verilmedi. Açmak için uygulama ayarlarından \"Fiziksel aktivite\" iznini ver.</string>
+    <string name="home_steps_settings">Ayarları aç</string>
+    <string name="home_steps_no_sensor">Bu cihazda adım sensörü yok.</string>
+    <string name="home_steps_note">Adımlar uygulama açıkken güncellenir. Bazı telefonlarda uygulama tamamen kapandıktan sonra atılan adımlar sayılmaz.</string>
+    <string name="profile_nutrition">Beslenme ve vücut</string>
+</resources>
